@@ -1,8 +1,5 @@
 import csv
 import re
-from calendar import week
-
-from lr4 import names
 
 # Задание 1
 # with open("task1-en.txt", "r") as file:
@@ -61,15 +58,17 @@ from lr4 import names
 
 # Доп задание
 with open("task_add.txt", "r") as file:
-     file4 = file.read()
+    file4 = file.read()
 
 # Ищем даты, сначала ДД-ММ-ГГГГ или ММ-ДД-ГГГГ
 dates = re.findall(r'(?<!^[a-zA-Z0-9])(?:3[0-1]|[0-2]\d)[./-](?:3[0-1]|[0-2]\d)[./-]\d{4}(?!^[a-zA-Z0-9])', file4)
 # Добавляем ГГГГ-ДД-ММ и ГГГГ-ММ-ДД
 dates += re.findall(r'(?<!^[a-zA-Z0-9])\d{4}[./-](?:3[0-1]|[0-2]\d)[./-](?:3[0-1]|[0-2]\d)(?!^[a-zA-Z0-9])', file4)
-
-films = re.findall(r'(?<!^[a-zA-Z0-9])[a-zA-Z0-9 ]+(?<!^[a-zA-Z0-9])', file4)
-
+# Ищем файлы
+files = re.findall(r'(?<!^[a-zA-Z0-9])[a-zA-Z0-9._()-]+\.[0-9]*[a-zA-Z]+[a-zA-Z0-9._()-]*(?<!^[a-zA-Z0-9])', file4)
+# Ищем номера
+phones = re.findall(r'(?<!^[a-zA-Z0-9])\+?\d+[(-]?\d{1,3}[)-]?\d{3}-?\d{2}-?\d{2}-?(?<!^[a-zA-Z0-9])', file4)
 
 print(dates)
-print(films)
+print(files)
+print(phones)
