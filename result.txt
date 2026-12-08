@@ -1,20 +1,41 @@
-1. Sherry Garland. The Silent Storm: Scholastic Edition - 1996
-2. Julio Cortazar. Rayuela - 2001
-3. Helen Brooks. Sleeping Partners  (Nine to Five) - 2003
-4. Andre Gide. Die Falschm?¼nzer. Tagebuch der Falschm?¼nzer. - 1996
-5. Tom Clancy. Tom Clancy's Power Plays: Cutting Edge (Power Plays, 6) - 2002
-6. William Hoffman. Wild Thorn - 2003
-7. Molly Cochran. The Broken Sword: The Return of King Arthur - 1998
-8. JOHN GRISHAM. The Brethren - 2000
-9. Tanith Lee. The Silver Metal Lover - 1999
-10. Hans Joachim Alpers. Shadowrun. Deutschland in den Schatten. - 2003
-11. Margaret Moorman. My Sisters Keeper: Learning to Cope With a Sibling's Mental Illness - 1992
-12. Ted Mooney. Easy Travel to Other Planets - 1982
-13. Zz Packer. Drinking Coffee Elsewhere - 2004
-14. Diana G. Gallagher. LOTSA LUCK SABRINA THE TEENAGE WITCH 10 - 1998
-15. Ian McEwan. Atonement - 2002
-16. Saul Bellow. The Adventures of Augie March - 2003
-17. Edwin A. Abbott. Flatland: A Romance of Many Dimensions (Dover Thrift Editions) - 1992
-18. Bernard King. New Perspectives: Runes - 2000
-19. Ilya Ilf. Little Golden America (Foreign Travelers in America, 1810-1935 Ser.) - 1974
-20. Ken Smith. Raw Deal: Horrible and Ironic Stories of Forgotten Americans - 1998
+y=-0.8414709848078965 при x=-1
+y=-0.8134155047893737 при x=-0.95
+y=-0.7833269096274834 при x=-0.9
+y=-0.7512804051402927 при x=-0.85
+y=-0.7173560908995228 при x=-0.8
+y=-0.6816387600233341 при x=-0.75
+y=-0.644217687237691 при x=-0.7
+y=-0.6051864057360395 при x=-0.65
+y=-0.5646424733950354 при x=-0.6
+y=-0.5226872289306592 при x=-0.55
+y=-0.479425538604203 при x=-0.5
+y=-0.43496553411123023 при x=-0.45
+y=-0.3894183423086505 при x=-0.4
+y=-0.34289780745545134 при x=-0.35
+y=-0.29552020666133955 при x=-0.3
+y=-0.24740395925452294 при x=-0.25
+y=-0.19866933079506122 при x=-0.2
+y=-0.14943813247359922 при x=-0.15
+y=-0.09983341664682815 при x=-0.1
+y=-0.04997916927067833 при x=-0.05
+y=0.0 при x=0.0
+y=0.04997916927067833 при x=0.05
+y=0.09983341664682815 при x=0.1
+y=0.14943813247359922 при x=0.15
+y=0.19866933079506122 при x=0.2
+y=0.24740395925452294 при x=0.25
+y=0.29552020666133955 при x=0.3
+y=0.34289780745545134 при x=0.35
+y=0.3894183423086505 при x=0.4
+y=0.43496553411123023 при x=0.45
+y=0.479425538604203 при x=0.5
+y=0.5226872289306592 при x=0.55
+y=0.5646424733950354 при x=0.6
+y=0.6051864057360395 при x=0.65
+y=0.644217687237691 при x=0.7
+y=0.6816387600233341 при x=0.75
+y=0.7173560908995228 при x=0.8
+y=0.7512804051402927 при x=0.85
+y=0.7833269096274834 при x=0.9
+y=0.8134155047893737 при x=0.95
+y=0.8414709848078965 при x=1.0
