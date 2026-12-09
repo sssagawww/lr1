@@ -1,41 +1,20 @@
-y=-0.8414709848078965 при x=-1
-y=-0.8134155047893737 при x=-0.95
-y=-0.7833269096274834 при x=-0.9
-y=-0.7512804051402927 при x=-0.85
-y=-0.7173560908995228 при x=-0.8
-y=-0.6816387600233341 при x=-0.75
-y=-0.644217687237691 при x=-0.7
-y=-0.6051864057360395 при x=-0.65
-y=-0.5646424733950354 при x=-0.6
-y=-0.5226872289306592 при x=-0.55
-y=-0.479425538604203 при x=-0.5
-y=-0.43496553411123023 при x=-0.45
-y=-0.3894183423086505 при x=-0.4
-y=-0.34289780745545134 при x=-0.35
-y=-0.29552020666133955 при x=-0.3
-y=-0.24740395925452294 при x=-0.25
-y=-0.19866933079506122 при x=-0.2
-y=-0.14943813247359922 при x=-0.15
-y=-0.09983341664682815 при x=-0.1
-y=-0.04997916927067833 при x=-0.05
-y=0.0 при x=0.0
-y=0.04997916927067833 при x=0.05
-y=0.09983341664682815 при x=0.1
-y=0.14943813247359922 при x=0.15
-y=0.19866933079506122 при x=0.2
-y=0.24740395925452294 при x=0.25
-y=0.29552020666133955 при x=0.3
-y=0.34289780745545134 при x=0.35
-y=0.3894183423086505 при x=0.4
-y=0.43496553411123023 при x=0.45
-y=0.479425538604203 при x=0.5
-y=0.5226872289306592 при x=0.55
-y=0.5646424733950354 при x=0.6
-y=0.6051864057360395 при x=0.65
-y=0.644217687237691 при x=0.7
-y=0.6816387600233341 при x=0.75
-y=0.7173560908995228 при x=0.8
-y=0.7512804051402927 при x=0.85
-y=0.7833269096274834 при x=0.9
-y=0.8134155047893737 при x=0.95
-y=0.8414709848078965 при x=1.0
+1. Miguel Mihura. Tres Sombreros De Copa - 1986
+2. Arundhati Roy. The God of Small Things - 1997
+3. Alesia Holliday. E-Mail to the Front: One Wife's Correspondence with Her Husband Overseas - 2003
+4. Richard Craze. Feng Shui: A Complete Guide (Complete Guides) - 1997
+5. Amy Tan. The Kitchen God's Wife - 1992
+6. Robert Ludlum. Road to Gandolfo - 1982
+7. Diana Hamilton. The Italian's Trophy Mistress  (Mistress To A Millionaire) - 2003
+8. Diane Wolkstein. Inanna - 1983
+9. Barry Clifford. The Lost Fleet: The Discovery of a Sunken Armada from the Golden Age of Piracy - 2002
+10. Joe Coomer. BEACHCOMBING FOR A SHIPWRECKED GOD - 1997
+11. Kirsten Larsen. Lizzie Goes Wild! (Lizzie McGuire Junior Novel, Book 3) - 2002
+12. Susan Conant. Bloodlines (Dog Lover's Mysteries) - 1994
+13. Sandra Brown. Prime Time - 1995
+14. Josh Koppel. Good/Grief - 2000
+15. Robert Angell. Getting into Films &amp; Television: How to Find the Best Way in (Jobs &amp; Careers) - 1997
+16. Dell Shannon. The Manson Curse - 1990
+17. Myla Goldberg. Bee Season - 2000
+18. Michael Johnston. Brideshead Regained - 2003
+19. Diane Mott Davidson. Harte Nuss. - 2000
+20. Carol Ryrie Brink. Caddie Woodlawn - Newbery Promo '99 (Aladdin Fiction) - 1999
